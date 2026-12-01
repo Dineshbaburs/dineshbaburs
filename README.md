@@ -18,42 +18,11 @@
   <img src="./assets/sec-identity.svg" width="100%" alt="Cyber Identity & Snapshot"/>
 </div>
 
-<table border="0" width="100%">
-<tr>
-<td width="58%" valign="top">
+<br/>
 
-Hey there! I'm **Dinesh Babu R S** — a **B.Tech Computer Science & Engineering** undergraduate with **Honors in Cyber Security** at **Christ (Deemed To Be University), Bengaluru**.
-
-I build across **Cybersecurity**, **Full-Stack Web Engineering**, **UI/UX Design**, and **Applied AI / FinTech**:
-- 🏛️ **Registered Copyright Author** *(Government of India, Copyright Act 1957)* for blockchain-based cloud integrity auditing
-- 🛡️ **Cybersecurity & Network Builder** — created **ResolverLens** at the **AIORI 3 Hackathon 2026 (South Regional Round)** & trained at **NCSRC @ IIT Madras Research Park**
-- 🏆 **3rd Prize Winner** at **Vibeathon | TechX 2026** *(IEEE CS Bangalore)* for **Career Navigator – 404: Neural Drift**
-- 💼 **2x Intern** — **L&T EduTech (FinTech / Software Engineering)** & **Oasis Infobyte (Web Development & UI/UX)**
-- 🧭 **Student Coordinator** for **Cipher Quest @ MAGNOVITE '26**
-
-</td>
-<td width="42%" valign="top">
-
-```json
-{
-  "name": "Dinesh Babu R S",
-  "degree": "B.Tech CSE (Hons. Cyber Security)",
-  "campus": "Christ University, Bengaluru",
-  "cgpa": "8.0 (2024–2028)",
-  "focus": [
-    "Cybersecurity & DNS Defense",
-    "Full-Stack (Angular / Node / MongoDB)",
-    "FinTech & Applied AI",
-    "UI/UX Engineering"
-  ],
-  "ip": "GoI Copyright (Blockchain Cloud Audit)",
-  "languages": ["English", "Tamil", "Hindi"]
-}
-```
-
-</td>
-</tr>
-</table>
+<div align="center">
+  <img src="./assets/identity-3d.svg" width="100%" alt="Dinesh Babu R S — 3D Identity & Engineering Pillars"/>
+</div>
 
 <img src="./assets/divider-3d.svg" width="100%" alt=""/>
 

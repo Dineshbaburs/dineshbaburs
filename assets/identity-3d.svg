@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 285" width="100%" role="img" aria-label="Dinesh Babu R S 3D Cyber Identity Dashboard">
+  <defs>
+    <linearGradient id="glassBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c1c"/>
+      <stop offset="55%" stop-color="#111635"/>
+      <stop offset="100%" stop-color="#07192c"/>
+    </linearGradient>
+    <linearGradient id="leftBrd" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f5d4"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="rightBrd" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#00f5d4"/>
+    </linearGradient>
+    <linearGradient id="tileBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d152e"/>
+      <stop offset="100%" stop-color="#17123a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- LEFT 3D GLASS CARD: IDENTITY & HIGHLIGHTS -->
+  <g>
+    <!-- 3D Extruded Depth Layers -->
+    <rect x="20" y="22" width="682" height="254" rx="16" fill="#020617" stroke="#0891b2" stroke-opacity="0.32"/>
+    <rect x="14" y="15" width="682" height="254" rx="16" fill="#0c1328" stroke="#1e293b"/>
+    <!-- Main Card -->
+    <rect x="8" y="8" width="682" height="254" rx="16" fill="url(#glassBg)" stroke="url(#leftBrd)" stroke-width="1.6"/>
+    <!-- Top Glowing Strip -->
+    <rect x="34" y="8" width="170" height="3" rx="1.5" fill="#00f5d4"/>
+
+    <!-- Card Header Pill -->
+    <rect x="28" y="24" width="642" height="30" rx="8" fill="#0a1328" stroke="#22d3ee" stroke-opacity="0.35"/>
+    <circle cx="46" cy="39" r="4.5" fill="#00f5d4">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="62" y="43" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#5eead4">PROFILE // B.TECH CSE (HONS. CYBER SECURITY) • CHRIST UNIVERSITY • CGPA 8.0</text>
+
+    <!-- Row 1 -->
+    <polygon points="42,74 50,82 42,90 34,82" fill="#00f5d4"/>
+    <text x="64" y="86" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5"><tspan font-weight="700" fill="#f8fafc">Registered Copyright Author</tspan><tspan fill="#94a3b8"> — GoI (1957 Act) · Blockchain Cloud Auditing</tspan></text>
+
+    <!-- Row 2 -->
+    <polygon points="42,110 50,118 42,126 34,118" fill="#38bdf8"/>
+    <text x="64" y="122" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5"><tspan font-weight="700" fill="#f8fafc">Cybersecurity &amp; DNS Builder</tspan><tspan fill="#94a3b8"> — ResolverLens (AIORI 3) &amp; NCSRC Workshop</tspan></text>
+
+    <!-- Row 3 -->
+    <polygon points="42,146 50,154 42,162 34,154" fill="#a855f7"/>
+    <text x="64" y="158" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5"><tspan font-weight="700" fill="#f8fafc">3rd Prize · TechX Vibeathon</tspan><tspan fill="#94a3b8"> — Career Navigator – 404 (IEEE CS Bangalore)</tspan></text>
+
+    <!-- Row 4 -->
+    <polygon points="42,182 50,190 42,198 34,190" fill="#f472b6"/>
+    <text x="64" y="194" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5"><tspan font-weight="700" fill="#f8fafc">2x Software &amp; Web Intern</tspan><tspan fill="#94a3b8"> — L&amp;T EduTech (FinTech) &amp; Oasis Infobyte</tspan></text>
+
+    <!-- Row 5 -->
+    <polygon points="42,218 50,226 42,234 34,226" fill="#2dd4bf"/>
+    <text x="64" y="230" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5"><tspan font-weight="700" fill="#f8fafc">Campus Tech Leadership</tspan><tspan fill="#94a3b8"> — Student Coordinator, Cipher Quest @ MAGNOVITE '26</tspan></text>
+  </g>
+
+  <!-- RIGHT 3D GLASS CARD: 4 FOCUS PILLARS -->
+  <g>
+    <!-- 3D Extruded Depth Layers -->
+    <rect x="724" y="22" width="468" height="254" rx="16" fill="#020617" stroke="#7c3aed" stroke-opacity="0.35"/>
+    <rect x="718" y="15" width="468" height="254" rx="16" fill="#0c1328" stroke="#1e293b"/>
+    <!-- Main Card -->
+    <rect x="712" y="8" width="468" height="254" rx="16" fill="url(#glassBg)" stroke="url(#rightBrd)" stroke-width="1.6"/>
+    <rect x="738" y="8" width="150" height="3" rx="1.5" fill="#a855f7"/>
+
+    <rect x="732" y="24" width="428" height="30" rx="8" fill="#130f2e" stroke="#a855f7" stroke-opacity="0.4"/>
+    <text x="946" y="43" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#e9d5ff">CORE ENGINEERING PILLARS</text>
+
+    <!-- Tile 1: Cybersecurity -->
+    <rect x="736" y="72" width="204" height="66" rx="10" fill="#020617"/>
+    <rect x="732" y="68" width="204" height="66" rx="10" fill="url(#tileBg)" stroke="#00f5d4" stroke-opacity="0.6" stroke-width="1.2"/>
+    <text x="750" y="93" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="800" fill="#5eead4">Cybersecurity</text>
+    <text x="750" y="116" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">DNS Defense • Threat Intel</text>
+
+    <!-- Tile 2: Full-Stack -->
+    <rect x="960" y="72" width="204" height="66" rx="10" fill="#020617"/>
+    <rect x="956" y="68" width="204" height="66" rx="10" fill="url(#tileBg)" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.2"/>
+    <text x="974" y="93" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="800" fill="#7dd3fc">Full-Stack Web</text>
+    <text x="974" y="116" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">Angular • Node • MongoDB</text>
+
+    <!-- Tile 3: FinTech & AI -->
+    <rect x="736" y="150" width="204" height="66" rx="10" fill="#020617"/>
+    <rect x="732" y="146" width="204" height="66" rx="10" fill="url(#tileBg)" stroke="#a855f7" stroke-opacity="0.6" stroke-width="1.2"/>
+    <text x="750" y="171" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="800" fill="#d8b4fe">FinTech &amp; Applied AI</text>
+    <text x="750" y="194" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">Python • ML Classification</text>
+
+    <!-- Tile 4: UI/UX -->
+    <rect x="960" y="150" width="204" height="66" rx="10" fill="#020617"/>
+    <rect x="956" y="146" width="204" height="66" rx="10" fill="url(#tileBg)" stroke="#f472b6" stroke-opacity="0.6" stroke-width="1.2"/>
+    <text x="974" y="171" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="800" fill="#fbcfe8">UI/UX Engineering</text>
+    <text x="974" y="194" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">Responsive Design • SPAs</text>
+
+    <!-- Bottom Location & Languages Strip -->
+    <rect x="732" y="224" width="428" height="24" rx="12" fill="#090d16" stroke="#334155" stroke-width="1"/>
+    <text x="946" y="240" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#94a3b8">Bengaluru, India  •  English  |  Tamil  |  Hindi</text>
+  </g>
+</svg>
