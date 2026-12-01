@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 52" width="196" height="48" role="img" aria-label="Email">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06222c"/>
+      <stop offset="100%" stop-color="#083a47"/>
+    </linearGradient>
+    <linearGradient id="brd" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5d4"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <!-- 3D Extruded Depth Base -->
+  <rect x="6" y="8" width="200" height="40" rx="11" fill="#021117" stroke="#0e7490" stroke-opacity="0.5"/>
+  <!-- Main Glass Face -->
+  <rect x="2" y="3" width="200" height="40" rx="11" fill="url(#bg)" stroke="url(#brd)" stroke-width="1.6"/>
+  <!-- Top Gloss Highlight -->
+  <path d="M 14 4 L 190 4" stroke="#99f6e4" stroke-opacity="0.45" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- Envelope Vector Icon -->
+  <rect x="22" y="14" width="24" height="18" rx="3.5" fill="none" stroke="#5eead4" stroke-width="1.8"/>
+  <path d="M 23.5 16 L 34 24.2 L 44.5 16" fill="none" stroke="#00f5d4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 3D Label -->
+  <text x="122" y="29" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="800" letter-spacing="1.6" fill="#021319">EMAIL</text>
+  <text x="121" y="28" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="800" letter-spacing="1.6" fill="#ccfbf1">EMAIL</text>
+</svg>
