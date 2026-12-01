@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 255" width="100%" role="img" aria-label="3D Isometric Achievement Spotlight Cards">
+  <defs>
+    <linearGradient id="bgPlate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b1a"/>
+      <stop offset="55%" stop-color="#111633"/>
+      <stop offset="100%" stop-color="#071a2d"/>
+    </linearGradient>
+    <linearGradient id="c1Border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f5d4"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="c2Border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="c3Border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="isoTopCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="isoTopViolet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c4b5fd"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="isoTopSky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- CARD 1: GoI Copyright Registration -->
+  <g>
+    <!-- 3D Extruded Depth Base -->
+    <rect x="20" y="22" width="368" height="218" rx="16" fill="#020617" stroke="#0891b2" stroke-opacity="0.35" stroke-width="1"/>
+    <rect x="14" y="15" width="368" height="218" rx="16" fill="#0c1328" stroke="#1e293b" stroke-width="1"/>
+    <!-- Floating Main Glass Card -->
+    <rect x="8" y="8" width="368" height="218" rx="16" fill="url(#bgPlate)" stroke="url(#c1Border)" stroke-width="1.6"/>
+    <!-- Top Accent Glow Bar -->
+    <rect x="34" y="8" width="120" height="3" rx="1.5" fill="#00f5d4"/>
+    <!-- 3D Isometric Cube Icon (Center x=192, y=54, r=22) -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,-3;0,3;0,-3" dur="4.2s" repeatCount="indefinite"/>
+      <polygon points="192,32 211,43 192,54 173,43" fill="url(#isoTopCyan)"/>
+      <polygon points="173,43 192,54 192,76 173,65" fill="#1d4ed8"/>
+      <polygon points="192,54 211,43 211,65 192,76" fill="#0e7490"/>
+      <polygon points="192,32 211,43 192,54 173,43" fill="none" stroke="#99f6e4" stroke-width="1"/>
+    </g>
+    <!-- Badge Pill -->
+    <rect x="86" y="88" width="212" height="22" rx="11" fill="#082f49" stroke="#22d3ee" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="192" y="103" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="#5eead4">GOVT. OF INDIA COPYRIGHT</text>
+    <!-- 3D Title -->
+    <text x="193" y="137" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="800" fill="#083344">Copyright Act, 1957</text>
+    <text x="192" y="136" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="800" fill="#f8fafc">Copyright Act, 1957</text>
+    <!-- Description Lines -->
+    <text x="192" y="162" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Decentralized Integrity Auditing</text>
+    <text x="192" y="180" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">of Cloud Storage Using Blockchain</text>
+    <text x="192" y="208" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#38bdf8">Blockchain • Cloud Security • IP</text>
+  </g>
+
+  <!-- CARD 2: AIORI 3 Hackathon 2026 -->
+  <g>
+    <!-- 3D Extruded Depth Base -->
+    <rect x="424" y="22" width="368" height="218" rx="16" fill="#020617" stroke="#6366f1" stroke-opacity="0.35" stroke-width="1"/>
+    <rect x="418" y="15" width="368" height="218" rx="16" fill="#0c1328" stroke="#1e293b" stroke-width="1"/>
+    <!-- Floating Main Glass Card -->
+    <rect x="412" y="8" width="368" height="218" rx="16" fill="url(#bgPlate)" stroke="url(#c2Border)" stroke-width="1.6"/>
+    <rect x="438" y="8" width="120" height="3" rx="1.5" fill="#38bdf8"/>
+    <!-- 3D Isometric Prism/Shield Cube (Center x=596, y=54, r=22) -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,3;0,-3;0,3" dur="4.6s" repeatCount="indefinite"/>
+      <polygon points="596,32 615,43 596,54 577,43" fill="url(#isoTopSky)"/>
+      <polygon points="577,43 596,54 596,76 577,65" fill="#5b21b6"/>
+      <polygon points="596,54 615,43 615,65 596,76" fill="#0369a1"/>
+      <polygon points="596,32 615,43 596,54 577,43" fill="none" stroke="#bae6fd" stroke-width="1"/>
+    </g>
+    <rect x="484" y="88" width="224" height="22" rx="11" fill="#1e1b4b" stroke="#818cf8" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="596" y="103" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="#a5b4fc">AIORI 3 HACKATHON 2026</text>
+    <text x="597" y="137" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="800" fill="#1e1b4b">ResolverLens (South Regional)</text>
+    <text x="596" y="136" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="800" fill="#f8fafc">ResolverLens (South Regional)</text>
+    <text x="596" y="162" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Authorised DNS Resolver Exposure &amp;</text>
+    <text x="596" y="180" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Amplification Risk Assessment Tool</text>
+    <text x="596" y="208" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#c084fc">Docker • Canary Checks • Rate Limit</text>
+  </g>
+
+  <!-- CARD 3: 3rd Prize Vibeathon TechX 2026 -->
+  <g>
+    <!-- 3D Extruded Depth Base -->
+    <rect x="828" y="22" width="364" height="218" rx="16" fill="#020617" stroke="#c026d3" stroke-opacity="0.35" stroke-width="1"/>
+    <rect x="822" y="15" width="364" height="218" rx="16" fill="#0c1328" stroke="#1e293b" stroke-width="1"/>
+    <!-- Floating Main Glass Card -->
+    <rect x="816" y="8" width="364" height="218" rx="16" fill="url(#bgPlate)" stroke="url(#c3Border)" stroke-width="1.6"/>
+    <rect x="842" y="8" width="120" height="3" rx="1.5" fill="#f472b6"/>
+    <!-- 3D Isometric Cube (Center x=998, y=54, r=22) -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,-3;0,3;0,-3" dur="4.9s" repeatCount="indefinite"/>
+      <polygon points="998,32 1017,43 998,54 979,43" fill="url(#isoTopViolet)"/>
+      <polygon points="979,43 998,54 998,76 979,65" fill="#701a75"/>
+      <polygon points="998,54 1017,43 1017,65 998,76" fill="#6b21a8"/>
+      <polygon points="998,32 1017,43 998,54 979,43" fill="none" stroke="#fbcfe8" stroke-width="1"/>
+    </g>
+    <rect x="879" y="88" width="238" height="22" rx="11" fill="#3b0764" stroke="#e879f9" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="998" y="103" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="#f5d0fe">3RD PRIZE • TECHX VIBEATHON</text>
+    <text x="999" y="137" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="800" fill="#4a044e">Career Navigator – 404</text>
+    <text x="998" y="136" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="800" fill="#f8fafc">Career Navigator – 404</text>
+    <text x="998" y="162" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">AI Career Intelligence, Skill-Gap</text>
+    <text x="998" y="180" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">30-Day Roadmap &amp; Mock Interviews</text>
+    <text x="998" y="208" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#f472b6">Python • Streamlit • PyPDF2 • Pandas</text>
+  </g>
+</svg>

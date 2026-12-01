@@ -25,7 +25,9 @@
 
 <img src="./assets/divider-3d.svg" width="100%" alt=""/>
 
-## ⚡ Cyber Identity & Snapshot
+<div align="center">
+  <img src="./assets/sec-identity.svg" width="100%" alt="Cyber Identity & Snapshot"/>
+</div>
 
 <table border="0" width="100%">
 <tr>
@@ -66,7 +68,11 @@ I build across **Cybersecurity**, **Full-Stack Web Engineering**, **UI/UX Design
 
 <img src="./assets/divider-3d.svg" width="100%" alt=""/>
 
-## 🧊 3D Tech Stack & Arsenal
+<div align="center">
+  <img src="./assets/sec-stack.svg" width="100%" alt="3D Tech Stack & Arsenal"/>
+</div>
+
+<br/>
 
 <div align="center">
 
@@ -93,22 +99,34 @@ I build across **Cybersecurity**, **Full-Stack Web Engineering**, **UI/UX Design
 
 <img src="./assets/divider-3d.svg" width="100%" alt=""/>
 
-## 🏆 Spotlight: IP, Hackathons & Publications
+<div align="center">
+  <img src="./assets/sec-spotlight.svg" width="100%" alt="Spotlight: IP, Hackathons & Publications"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/spotlight-3d.svg" width="100%" alt="3D Isometric Achievement Cards"/>
+</div>
 
 <div align="center">
 
-| Highlight | Domain | Summary |
-|---|---|---|
-| 🏛️ **Government of India Copyright Registration** | Blockchain · Cloud Security | Official registration under the **Copyright Act, 1957** for *"Decentralized Integrity Auditing of Cloud Storage Using Blockchain Technology"* *(co-authored with Dr. Jayapandian N & team)*. |
-| 🛡️ **AIORI 3 Hackathon 2026 — South Regional Round** | Cybersecurity · DNS | Represented Christ University (Team Ekam @ BMSCE) with **ResolverLens**, assessing authorised DNS resolver exposure & amplification risk via Docker, canary verification, rate limiting, and 4-state classification. |
-| 🏆 **3rd Prize — Vibeathon \| TechX 2026** | Applied AI · CareerTech | Won 3rd Prize (IEEE CS Bangalore Chapter) for **Career Navigator – 404: Neural Drift**, combining resume parsing, skill-gap detection, 30-day execution roadmaps, and mock interviews. |
-| ✍️ **Published Technical Writing** | Biotechnology · Web Dev | Authored [*The Gene Editing Revolution: CRISPR Technology*](https://theancienttimesnews.com/the-gene-editing-revolution-crispr-technology/) (*The Ancient Times News*) and [*My OIBSIP Internship Journey with Oasis Infobyte*](https://www.linkedin.com/pulse/my-oibsip-internship-journey-oasis-infobyte-dinesh-babu-r-s-w7hhc/) (*LinkedIn Pulse*). |
+✍️ **Published Technical Writing:** &nbsp;
+<a href="https://theancienttimesnews.com/the-gene-editing-revolution-crispr-technology/">
+  <img src="https://img.shields.io/badge/The_Ancient_Times-CRISPR_Technology-0891B2?style=plastic" alt="CRISPR Article"/>
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/pulse/my-oibsip-internship-journey-oasis-infobyte-dinesh-babu-r-s-w7hhc/">
+  <img src="https://img.shields.io/badge/LinkedIn_Pulse-OIBSIP_Internship_Journey-0A66C2?style=plastic&logo=linkedin&logoColor=white" alt="OIBSIP Article"/>
+</a>
 
 </div>
 
 <img src="./assets/divider-3d.svg" width="100%" alt=""/>
 
-## 💼 Experience, Leadership & Training
+<div align="center">
+  <img src="./assets/sec-experience.svg" width="100%" alt="Experience, Leadership & Training"/>
+</div>
 
 <table border="0" width="100%">
 <tr>
@@ -147,7 +165,9 @@ I build across **Cybersecurity**, **Full-Stack Web Engineering**, **UI/UX Design
 
 <img src="./assets/divider-3d.svg" width="100%" alt=""/>
 
-## 🚀 Featured Projects
+<div align="center">
+  <img src="./assets/sec-projects.svg" width="100%" alt="Featured Projects & Builds"/>
+</div>
 
 <div align="center">
 
@@ -178,7 +198,9 @@ I build across **Cybersecurity**, **Full-Stack Web Engineering**, **UI/UX Design
 
 <img src="./assets/divider-3d.svg" width="100%" alt=""/>
 
-## 📜 Licenses, Certifications & Education
+<div align="center">
+  <img src="./assets/sec-certs.svg" width="100%" alt="Licenses, Certifications & Academics"/>
+</div>
 
 <div align="center">
 
@@ -225,36 +247,40 @@ I build across **Cybersecurity**, **Full-Stack Web Engineering**, **UI/UX Design
 
 <img src="./assets/divider-3d.svg" width="100%" alt=""/>
 
-## 📊 3D Trophies & GitHub Telemetry
+<div align="center">
+  <img src="./assets/sec-telemetry.svg" width="100%" alt="3D Trophies & GitHub Telemetry"/>
+</div>
+
+<br/>
 
 <div align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=Dineshbaburs&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=12" alt="GitHub Profile Trophies"/>
+    <img src="https://trophy.ryglcloud.net/?username=Dineshbaburs&theme=tokyonight&no-frame=true&no-bg=true&column=6&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C&margin-w=12" alt="GitHub Profile Trophies"/>
   </a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Dineshbaburs&show_icons=true&theme=tokyonight&hide_border=false&border_color=1e293b&include_all_commits=true&count_private=true&bg_color=090d16&title_color=00f5d4&icon_color=a855f7&text_color=e2e8f0&border_radius=12" alt="Dinesh's GitHub Stats"/>
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dineshbaburs&layout=compact&theme=tokyonight&hide_border=false&border_color=1e293b&bg_color=090d16&title_color=00f5d4&text_color=e2e8f0&langs_count=8&border_radius=12" alt="Top Languages"/>
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=Dineshbaburs&show_icons=true&theme=tokyonight&hide_border=false&border_color=1e293b&include_all_commits=true&count_private=true&bg_color=090d16&title_color=00f5d4&icon_color=a855f7&text_color=e2e8f0&border_radius=12" alt="Dinesh's GitHub Stats"/>
+  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Dineshbaburs&layout=compact&theme=tokyonight&hide_border=false&border_color=1e293b&bg_color=090d16&title_color=00f5d4&text_color=e2e8f0&langs_count=8&border_radius=12" alt="Top Languages"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Dineshbaburs&theme=tokyonight-duo&hide_border=false&border=1E293B&background=090D16&ring=00F5D4&fire=A855F7&currStreakLabel=00F5D4&sideLabels=38BDAE&dates=94A3B8&currStreakNum=F8FAFC&sideNums=E2E8F0&stroke=1E293B&border_radius=12&card_width=685" alt="GitHub Streak" width="62%"/>
+  <img src="https://streak-stats.demolab.com?user=Dineshbaburs&theme=tokyonight-duo&hide_border=false&border=1E293B&background=090D16&ring=00F5D4&fire=A855F7&currStreakLabel=00F5D4&sideLabels=38BDAE&dates=94A3B8&currStreakNum=F8FAFC&sideNums=E2E8F0&stroke=1E293B&border_radius=12&card_width=685" alt="GitHub Streak" width="64%"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dineshbaburs&bg_color=090d16&color=00f5d4&line=a855f7&point=00f5d4&area=true&area_color=6d28d9&title_color=00f5d4&border_color=1e293b&hide_border=false&custom_title=31-Day%20Contribution%20Wave" alt="GitHub Contribution Wave" width="94%"/>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Dineshbaburs&bg_color=090d16&color=00f5d4&line=a855f7&point=00f5d4&area=true&area_color=6d28d9&title_color=00f5d4&border_color=1e293b&hide_border=false&custom_title=31-Day%20Contribution%20Wave" alt="GitHub Contribution Wave" width="96%"/>
 </div>
 
-<!-- Optional 3D Isometric Contribution Skyline (generated after running .github/workflows/3d-contrib.yml on GitHub):
+<!-- Optional 3D Isometric Contribution Skyline (auto-generated by .github/workflows/3d-contrib.yml after push):
 <div align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Isometric Contribution Graph" width="94%"/>
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Isometric Contribution Graph" width="96%"/>
 </div>
 -->
 

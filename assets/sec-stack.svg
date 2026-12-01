@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 66" width="100%" role="img" aria-label="3D Tech Stack and Arsenal">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#071327"/>
+      <stop offset="50%" stop-color="#19103c"/>
+      <stop offset="100%" stop-color="#07172a"/>
+    </linearGradient>
+    <linearGradient id="brd" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="9" width="1186" height="52" rx="12" fill="#020617" stroke="#7c3aed" stroke-opacity="0.35"/>
+  <rect x="4" y="4" width="1186" height="52" rx="12" fill="url(#bg)" stroke="url(#brd)" stroke-width="1.4"/>
+  <!-- Stacked 3D Isometric Layers -->
+  <polygon points="34,12 49,20 34,28 19,20" fill="#38bdf8"/>
+  <polygon points="19,27 34,35 49,27 49,32 34,40 19,32" fill="#a855f7"/>
+  <polygon points="19,36 34,44 49,36 49,41 34,49 19,41" fill="#00f5d4"/>
+  <text x="68" y="38" font-family="'Segoe UI', system-ui, sans-serif" font-size="21" font-weight="800" letter-spacing="1" fill="#1e1b4b">3D TECH STACK &amp; ARSENAL</text>
+  <text x="66" y="36" font-family="'Segoe UI', system-ui, sans-serif" font-size="21" font-weight="800" letter-spacing="1" fill="#f8fafc">3D TECH STACK &amp; ARSENAL</text>
+  <rect x="1032" y="19" width="138" height="22" rx="11" fill="#0f172a" stroke="#a855f7" stroke-opacity="0.5"/>
+  <text x="1101" y="34" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#d8b4fe">// 02.ARSENAL</text>
+</svg>

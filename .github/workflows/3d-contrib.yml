@@ -1,6 +1,11 @@
 name: Generate 3D Profile Contributions
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - ".github/workflows/3d-contrib.yml"
   schedule:
     - cron: "0 18 * * *"
   workflow_dispatch:

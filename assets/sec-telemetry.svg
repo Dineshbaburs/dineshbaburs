@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 66" width="100%" role="img" aria-label="3D Trophies and GitHub Telemetry">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#071327"/>
+      <stop offset="50%" stop-color="#1e113f"/>
+      <stop offset="100%" stop-color="#06192d"/>
+    </linearGradient>
+    <linearGradient id="brd" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5d4"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#00f5d4" stop-opacity="0.3"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="9" width="1186" height="52" rx="12" fill="#020617" stroke="#a855f7" stroke-opacity="0.35"/>
+  <rect x="4" y="4" width="1186" height="52" rx="12" fill="url(#bg)" stroke="url(#brd)" stroke-width="1.4"/>
+  <polygon points="34,14 48,22 34,30 20,22" fill="#00f5d4"/>
+  <polygon points="20,22 34,30 34,46 20,38" fill="#7e22ce"/>
+  <polygon points="34,30 48,22 48,38 34,46" fill="#0e7490"/>
+  <text x="68" y="38" font-family="'Segoe UI', system-ui, sans-serif" font-size="21" font-weight="800" letter-spacing="1" fill="#3b0764">3D TROPHIES &amp; GITHUB TELEMETRY</text>
+  <text x="66" y="36" font-family="'Segoe UI', system-ui, sans-serif" font-size="21" font-weight="800" letter-spacing="1" fill="#f8fafc">3D TROPHIES &amp; GITHUB TELEMETRY</text>
+  <rect x="1024" y="19" width="146" height="22" rx="11" fill="#0f172a" stroke="#00f5d4" stroke-opacity="0.5"/>
+  <text x="1097" y="34" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#5eead4">// 07.TELEMETRY</text>
+</svg>
