@@ -230,7 +230,9 @@
 <br/>
 
 <!-- SNAKE-CONTRIB:START -->
-<!-- Auto-populated by .github/workflows/update-telemetry.yml after your first push -->
+<div align="center">
+  <img src="./assets/generated/github-snake-cyber.svg" alt="Animated Contribution Snake" width="96%"/>
+</div>
 <!-- SNAKE-CONTRIB:END -->
 
 <br/>
