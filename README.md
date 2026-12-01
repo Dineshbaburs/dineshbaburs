@@ -7,7 +7,7 @@
 </div>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/dineshbaburs/"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn"/></a>&nbsp;&nbsp;<a href="https://github.com/Dineshbaburs"><img src="./assets/btn-github.svg" height="44" alt="GitHub"/></a>&nbsp;&nbsp;<a href="mailto:rsdineshbaburajkumar@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email"/></a>&nbsp;&nbsp;<a href="https://orcid.org/0009-0001-9929-498X"><img src="./assets/btn-orcid.svg" height="44" alt="ORCID"/></a>
+  <a href="https://www.linkedin.com/in/dineshbaburs/"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn"/></a>&nbsp;&nbsp;<a href="https://github.com/Dineshbaburs"><img src="./assets/btn-github.svg" height="44" alt="GitHub"/></a>&nbsp;&nbsp;<a href="mailto:rsdineshbaburajkumar@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email"/></a>
 </div>
 
 <br/>
@@ -232,12 +232,6 @@
 <!-- SNAKE-CONTRIB:START -->
 <!-- Auto-populated by .github/workflows/update-telemetry.yml after your first push -->
 <!-- SNAKE-CONTRIB:END -->
-
-<br/>
-
-<div align="center">
-  <img src="./assets/opento-3d.svg" alt="Open To Internships, Research and Collaborations" width="100%"/>
-</div>
 
 <br/>
 
