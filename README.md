@@ -1,174 +1,265 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Dinesh%20Babu%20R%20S&fontSize=44&fontColor=fff&fontAlignY=38&desc=Building%20at%20the%20intersection%20of%20Web%20Dev%2C%20UI%2FUX%2C%20AI%20%26%20Cyber%20Security&descAlignY=58&descSize=15" width="100%"/>
+<div align="center">
+  <img src="./assets/hero-3d.svg" alt="Dinesh Babu R S — 3D Cyber Banner" width="100%"/>
+</div>
+
+<div align="center">
+  <a href="https://github.com/Dineshbaburs">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1100&color=00F5D4&center=true&vCenter=true&width=760&height=42&lines=B.Tech+CSE+(Hons.+in+Cyber+Security)+%40+Christ+University;FinTech+%26+Software+Intern+%40+L%26T+EduTech;GoI+Registered+Copyright+Author+%E2%80%A2+Blockchain+%26+Cloud;AIORI+3+%26+TechX+Builder+%E2%80%A2+ResolverLens+%26+Career+Navigator;Angular+%E2%80%A2+Node.js+%E2%80%A2+Python+%E2%80%A2+Docker+%E2%80%A2+MongoDB" alt="Typing SVG" />
+  </a>
+</div>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/dineshbaburs/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:rsdineshbaburajkumar@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/Dineshbaburs">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="mailto:rsdineshbaburajkumar@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Dineshbaburs&color=0891b2&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
+</div>
+
+<br/>
+
+<img src="./assets/divider-3d.svg" width="100%" alt=""/>
+
+## ⚡ Cyber Identity & Snapshot
+
+<table border="0" width="100%">
+<tr>
+<td width="58%" valign="top">
+
+Hey there! I'm **Dinesh Babu R S** — a **B.Tech Computer Science & Engineering** undergraduate with **Honors in Cyber Security** at **Christ (Deemed To Be University), Bengaluru**.
+
+I build across **Cybersecurity**, **Full-Stack Web Engineering**, **UI/UX Design**, and **Applied AI / FinTech**:
+- 🏛️ **Registered Copyright Author** *(Government of India, Copyright Act 1957)* for blockchain-based cloud integrity auditing
+- 🛡️ **Cybersecurity & Network Builder** — created **ResolverLens** at the **AIORI 3 Hackathon 2026 (South Regional Round)** & trained at **NCSRC @ IIT Madras Research Park**
+- 🏆 **3rd Prize Winner** at **Vibeathon | TechX 2026** *(IEEE CS Bangalore)* for **Career Navigator – 404: Neural Drift**
+- 💼 **2x Intern** — **L&T EduTech (FinTech / Software Engineering)** & **Oasis Infobyte (Web Development & UI/UX)**
+- 🧭 **Student Coordinator** for **Cipher Quest @ MAGNOVITE '26**
+
+</td>
+<td width="42%" valign="top">
+
+```json
+{
+  "name": "Dinesh Babu R S",
+  "degree": "B.Tech CSE (Hons. Cyber Security)",
+  "campus": "Christ University, Bengaluru",
+  "cgpa": "8.0 (2024–2028)",
+  "focus": [
+    "Cybersecurity & DNS Defense",
+    "Full-Stack (Angular / Node / MongoDB)",
+    "FinTech & Applied AI",
+    "UI/UX Engineering"
+  ],
+  "ip": "GoI Copyright (Blockchain Cloud Audit)",
+  "languages": ["English", "Tamil", "Hindi"]
+}
+```
+
+</td>
+</tr>
+</table>
+
+<img src="./assets/divider-3d.svg" width="100%" alt=""/>
+
+## 🧊 3D Tech Stack & Arsenal
+
+<div align="center">
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=py,java,c,ts,js,nodejs,express,mongodb,docker,aws&perline=10" alt="Core Backend, Cloud and Systems Stack"/>
+</a>
+<br/>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=html,css,angular,react,bootstrap,jquery,matlab,git,github,vscode&perline=10" alt="Frontend, Data and Tooling Stack"/>
+</a>
+
+<br/><br/>
+
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=plastic&logo=streamlit&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=plastic&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=plastic)
+![Angular Material](https://img.shields.io/badge/Angular_Material-DD0031?style=plastic&logo=angular&logoColor=white)
+![DNS Security](https://img.shields.io/badge/DNS_Security-0891B2?style=plastic)
+![Threat Intelligence](https://img.shields.io/badge/Threat_Intelligence-6D28D9?style=plastic)
+![Alpha Vantage API](https://img.shields.io/badge/Alpha_Vantage_API-0F9D58?style=plastic)
+![Chrome DevTools](https://img.shields.io/badge/Chrome_DevTools-4285F4?style=plastic&logo=googlechrome&logoColor=white)
+
+</div>
+
+<img src="./assets/divider-3d.svg" width="100%" alt=""/>
+
+## 🏆 Spotlight: IP, Hackathons & Publications
+
+<div align="center">
+
+| Highlight | Domain | Summary |
+|---|---|---|
+| 🏛️ **Government of India Copyright Registration** | Blockchain · Cloud Security | Official registration under the **Copyright Act, 1957** for *"Decentralized Integrity Auditing of Cloud Storage Using Blockchain Technology"* *(co-authored with Dr. Jayapandian N & team)*. |
+| 🛡️ **AIORI 3 Hackathon 2026 — South Regional Round** | Cybersecurity · DNS | Represented Christ University (Team Ekam @ BMSCE) with **ResolverLens**, assessing authorised DNS resolver exposure & amplification risk via Docker, canary verification, rate limiting, and 4-state classification. |
+| 🏆 **3rd Prize — Vibeathon \| TechX 2026** | Applied AI · CareerTech | Won 3rd Prize (IEEE CS Bangalore Chapter) for **Career Navigator – 404: Neural Drift**, combining resume parsing, skill-gap detection, 30-day execution roadmaps, and mock interviews. |
+| ✍️ **Published Technical Writing** | Biotechnology · Web Dev | Authored [*The Gene Editing Revolution: CRISPR Technology*](https://theancienttimesnews.com/the-gene-editing-revolution-crispr-technology/) (*The Ancient Times News*) and [*My OIBSIP Internship Journey with Oasis Infobyte*](https://www.linkedin.com/pulse/my-oibsip-internship-journey-oasis-infobyte-dinesh-babu-r-s-w7hhc/) (*LinkedIn Pulse*). |
+
+</div>
+
+<img src="./assets/divider-3d.svg" width="100%" alt=""/>
+
+## 💼 Experience, Leadership & Training
+
+<table border="0" width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### 🔹 Software Engineer / FinTech Intern
+**Larsen & Toubro (L&T) EduTech** · *Apr – May 2026 · Chennai*
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=white)
+![FinTech](https://img.shields.io/badge/FinTech-0A66C2?style=plastic)
+![Financial Analysis](https://img.shields.io/badge/Financial_Analysis-150458?style=plastic)
+
+- Engineered Python backend modules for **Intelligent Expense Categorization Using Transaction Data**.
+- Built transaction processing, financial data pipelines, and ML-assisted automated expense classification.
+
+</td>
+<td width="50%" valign="top">
+
+### 🔹 Web Development & Designing Intern
+**Oasis Infobyte (AICTE OIB-SIP)** · *Nov – Dec 2025*
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=plastic&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=plastic&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=plastic&logo=javascript&logoColor=black)
+
+- Built 4 responsive interactive web apps spanning productivity, auth flows, glassmorphism UI, and editorial layouts.
+- Strengthened DOM architecture, Flexbox/Grid systems, and clean front-end engineering practices.
+
+</td>
+</tr>
+</table>
+
+- 🧭 **Student Coordinator — Cipher Quest @ MAGNOVITE '26** *(Sep 2026 · Christ University, Kengeri Campus)* — Represented the Dept. of CSE and received a **Certificate of Appreciation** as an Organizing Committee member.
+- 🛡️ **Cyber Security Technical Workshop 2026** *(Jun 2026 · NCSRC @ IIT Madras Research Park, Chennai)* — Intensive hands-on training in Ethical Hacking, Penetration Testing, Digital Forensics, Incident Response, Threat Intelligence, and AI-driven Cyber Defense.
+- 🌐 **TechX Bangalore 2024** *(Nov – Dec 2024 · IEEE Computer Society SYP @ BMSCE & Christ University)* — Active participant across multi-day engineering and networking sessions.
+
+<img src="./assets/divider-3d.svg" width="100%" alt=""/>
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+| Project | Stack | Key Capabilities |
+|---|---|---|
+| **ResolverLens** *(AIORI 3 Hackathon 2026)* | `Docker` · `DNS` · `Cybersecurity` | Assesses authorised DNS servers for external recursive exposure & amplification risks; classifies into *Recursive*, *Authoritative-only*, *Refused*, or *Inconclusive* with canary checks & rate limiting. |
+| **Decentralized Cloud Integrity Auditing** *(GoI Copyright)* | `Blockchain` · `Cloud Storage` | Copyright-registered decentralized auditing architecture ensuring verifiable data integrity and trust across cloud storage environments. |
+| **Career Navigator – 404: Neural Drift** *(3rd Prize, TechX '26)* | `Python` · `Streamlit` · `PyPDF2` · `Pandas` · `Matplotlib` | Parses resumes via regex & NLP heuristics, scores role readiness, detects skill gaps, builds a 30-day execution roadmap, and simulates Behavioral/Technical/HR interviews. |
+| **Hotel Booking & Room Management System** | `Angular` · `TypeScript` · `Angular Material` · `CSS` | Scalable single-page web application with room search, real-time availability tracking, reservations, and reactive forms. |
+| **Stock Market Dashboard UI/UX** | `HTML` · `CSS` · `JavaScript` · `jQuery` · `Bootstrap` · `Alpha Vantage API` | Live market tracker integrating real-time Alpha Vantage quotes with responsive charts and Chrome DevTools performance tuning. |
+| **Event Calendar UI/UX** | `HTML` · `CSS` · `JavaScript` · `jQuery` · `Bootstrap` | Interactive dynamic scheduling interface with responsive layout and seamless event handling. |
+| **Restaurant UI/UX** | `HTML` · `CSS` | Clean, accessible restaurant showcase focused on modern navigation and cross-device responsiveness. |
+
+</div>
+
+<details>
+<summary><b>🧩 Click to expand Oasis Infobyte (OIB-SIP) Web & UI/UX Builds (4 Projects)</b></summary>
+<br/>
+
+| Project | Stack | Highlights |
+|---|---|---|
+| **Daily Task Manager Web App** | `HTML5` · `CSS3` · `JavaScript` | Glassmorphism productivity dashboard with task CRUD, `All / Pending / Completed` filtering, and live task statistics. |
+| **Simple Authentication System** | `HTML5` · `CSS3` · `JavaScript` | Single-page login, registration, and confirmation screens driven by dynamic JS state switching and input validation. |
+| **Modern Neon Calculator** | `HTML5` · `CSS3` · `JavaScript` | Futuristic neon-glow glass interface supporting full arithmetic operations with both mouse and keyboard bindings. |
+| **Ratan Tata Tribute Webpage** | `HTML5` · `CSS3` | Responsive card-based editorial layout featuring a hero overlay banner, gallery, and smooth hover transitions. |
+
+</details>
+
+<img src="./assets/divider-3d.svg" width="100%" alt=""/>
+
+## 📜 Licenses, Certifications & Education
+
+<div align="center">
+
+| Certification | Issuer | Issued | Focus |
+|---|---|---|---|
+| **Advanced JavaScript Backend Frameworks (Node JS, Express JS)** | L&T EduTech | Aug 2026 | `Node.js` · `Express.js` · `REST APIs` *(First Class)* |
+| **AWS Academy Graduate – Cloud Foundations** | AWS Academy | 2026 | `AWS` · `Cloud Architecture` *(20h)* |
+| **Software Engineering** | Infosys Springboard | Sep 2026 | `SDLC` · `Engineering Practices` |
+| **Network Fundamentals** | Infosys Springboard | Jan 2026 | `OSI/TCP-IP` · `Networking` |
+| **Advanced JavaScript Frontend Frameworks (Angular / React)** | L&T EduTech | Nov 2025 | `Angular` · `React` *(First Class Distinction)* |
+| **MongoDB & Document Model / Atlas / Basics for Students** | MongoDB | Jun–Nov 2025 | `MongoDB` · `Atlas` · `NoSQL` |
+| **Front End UI and UX Developer** | L&T EduTech | Jun–Oct 2025 | `UI/UX` · `Responsive Web` |
+| **Python Programming: A Practical Approach** | Udemy | Sep 2025 | `Python` |
+| **Foundation Level Threat Intelligence Analyst** | arcX | Aug 2025 | `Cyber Threat Intelligence` |
+| **Data Science and Analytics** | HP LIFE | May 2025 | `Data Science` · `Analytics` |
+| **TCS iON Career Edge – Young Professional** | TCS iON | May 2025 | `ITSM` · `Communication` · `Career Skills` |
+| **MATLAB Onramp** | MathWorks | 2025 | `MATLAB` · `Data Visualization` |
+| **Career Essentials in Software Development & Generative AI** | Microsoft & LinkedIn | Aug–Dec 2024 | `Programming` · `Generative AI` · `AI Ethics` |
+
+</div>
+
+<details>
+<summary><b>📚 Additional LinkedIn Learning Specializations (9 Completed Courses)</b></summary>
+<br/>
+
+- *Programming Foundations: Fundamentals* & *Beyond the Fundamentals* (Dec 2024)
+- *Introduction to Career Skills in Software Development* (Dec 2024)
+- *Introduction to Artificial Intelligence (2023)* (Aug 2024)
+- *Ethics in the Age of Generative AI* · *What Is Generative AI?* · *Generative AI: The Evolution of Thoughtful Online Search* (Jul 2024)
+- *Streamlining Your Work with Microsoft Copilot* & *Learning Microsoft 365 Copilot* (Jul 2024)
+
+</details>
+
+<br/>
+
+<div align="center">
+
+| | Institution | Program | Details |
+|---|---|---|---|
+| 🎓 | **Christ (Deemed To Be University), Bengaluru** | B.Tech — Computer Science & Engineering *(Honors in Cyber Security)* | **CGPA 8.0** · *2024–2028* |
+| 🏫 | **Notre Dame of Holy Cross School, Salem** | Senior Secondary *(CBSE)* | *Completed 2024* |
+
+</div>
+
+<img src="./assets/divider-3d.svg" width="100%" alt=""/>
+
+## 📊 3D Trophies & GitHub Telemetry
+
+<div align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=Dineshbaburs&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=12" alt="GitHub Profile Trophies"/>
   </a>
 </div>
 
 <br/>
 
-## 🧑‍💻 About Me
-
-Hey! I'm **Dinesh Babu R S** — a Computer Science and Engineering undergraduate (with **Honors in Cyber Security**) at **Christ (Deemed To Be University), Bengaluru**, with hands-on experience in web development, UI/UX design, and FinTech data engineering.
-
-I build responsive web applications and interactive dashboards using **HTML, CSS, JavaScript, TypeScript, and Angular**, as well as data-driven Python tools like **Career Navigator** (3rd Prize Winner at Vibeathon | TechX 2026). Previously, I completed a FinTech internship at **Larsen & Toubro (L&T) EduTech**, building Python backend modules for intelligent expense categorization.
-
-- 📍 Studying in **Bengaluru, India**
-- 🎓 **B.Tech CSE (Honors in Cyber Security)** @ Christ University *(2024–2028)*
-- 💼 **FinTech Intern** @ Larsen & Toubro (L&T) EduTech *(Apr–May 2026)*
-- 🏆 **3rd Prize Winner** — Vibeathon | TechX 2026 *(Career Navigator – 404: Neural Drift)*
-- 🔭 Exploring **AI & ML, Cybersecurity, and Modern Web & UI/UX Design**
-
----
-
-## 🛠️ Tech Stack
-
-<table border="0">
-<tr><td valign="top" width="33%">
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-</td><td valign="top" width="33%">
-
-**Frameworks & Libraries**
-
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Angular Material](https://img.shields.io/badge/Angular_Material-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-
-</td><td valign="top" width="33%">
-
-**Tools & APIs**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Chrome DevTools](https://img.shields.io/badge/Chrome_DevTools-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
-![Alpha Vantage API](https://img.shields.io/badge/Alpha_Vantage_API-0F9D58?style=flat-square)
-
-</td></tr>
-</table>
-
----
-
-## 📊 GitHub Stats
-
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Dineshbaburs&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dineshbaburs&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Dineshbaburs&show_icons=true&theme=tokyonight&hide_border=false&border_color=1e293b&include_all_commits=true&count_private=true&bg_color=090d16&title_color=00f5d4&icon_color=a855f7&text_color=e2e8f0&border_radius=12" alt="Dinesh's GitHub Stats"/>
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dineshbaburs&layout=compact&theme=tokyonight&hide_border=false&border_color=1e293b&bg_color=090d16&title_color=00f5d4&text_color=e2e8f0&langs_count=8&border_radius=12" alt="Top Languages"/>
 </div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Dineshbaburs&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10&card_width=685" alt="GitHub Streak" width="60%"/>
-</div>
-
----
-
-## 💼 Experience
-
-**Larsen & Toubro (L&T) EduTech — FinTech Intern** · Apr–May 2026
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FinTech](https://img.shields.io/badge/FinTech-0A66C2?style=flat-square)
-![Data Analysis](https://img.shields.io/badge/Data_Analysis-150458?style=flat-square)
-
-- Completed a 1-month FinTech internship contributing to **Intelligent Expense Categorization Using Transaction Data**
-- Implemented Python backend modules for transaction processing, data analysis, and automated expense classification
-- Applied structured problem-solving to real-world financial technology workflows
-
----
-
-## 🚀 Projects
+<br/>
 
 <div align="center">
-
-| Project | Stack | What it does |
-|---------|-------|--------------|
-| **Career Navigator – AI Career Intelligence Engine** | Python · Streamlit · Pandas · Matplotlib | AI-powered career intelligence platform featuring resume parsing, skill extraction, role-readiness scoring, skill-gap analysis, and an interactive 30-day improvement roadmap. |
-| **Stock Market Dashboard UI/UX** | HTML · CSS · JavaScript · jQuery · Bootstrap · Alpha Vantage API | Real-time stock market dashboard integrating the Alpha Vantage API for live market data, responsive visualization, and Chrome DevTools performance tuning. |
-| **Hotel Booking & Room Management System** | Angular · TypeScript · HTML · CSS · Angular Material | Scalable Angular SPA for room search, availability tracking, and reservations built with reactive forms and Angular Material. |
-| **Event Calendar UI/UX** | HTML · CSS · JavaScript · jQuery · Bootstrap | Interactive scheduling interface supporting dynamic event handling and responsive Bootstrap layouts. |
-| **Restaurant UI/UX** | HTML · CSS | Responsive restaurant web interface focused on clean UI/UX design, clear menu presentation, and accessible cross-device navigation. |
-
+  <img src="https://streak-stats.demolab.com?user=Dineshbaburs&theme=tokyonight-duo&hide_border=false&border=1E293B&background=090D16&ring=00F5D4&fire=A855F7&currStreakLabel=00F5D4&sideLabels=38BDAE&dates=94A3B8&currStreakNum=F8FAFC&sideNums=E2E8F0&stroke=1E293B&border_radius=12&card_width=685" alt="GitHub Streak" width="62%"/>
 </div>
 
----
-
-## 🏆 Achievements & Publications
-
-- **3rd Prize Winner – Vibeathon | TechX 2026** — Built **Career Navigator – 404: Neural Drift**, an AI-powered career intelligence platform that analyzes resumes, evaluates role readiness, identifies skill gaps, and generates a 30-day improvement roadmap.
-- **Article — *The Gene Editing Revolution: CRISPR Technology*** *(Published in The Ancient Times News)* — Researched and authored an in-depth article covering CRISPR scientific advancements, real-world applications, and ethical implications.
-
----
-
-## 📜 Certifications
+<br/>
 
 <div align="center">
-
-| Certificate | Issuer | Date |
-|-------------|--------|------|
-| Network Fundamentals | Infosys Springboard | Jan 2026 |
-| Front End UI and UX Developer | L&T EduTech | Jun–Oct 2025 |
-| Python Programming: A Practical Approach | Udemy | Sep 2025 |
-| Foundation Level Threat Intelligence Analyst | arcX | Aug 2025 |
-| Data Science and Analytics | HP Life | May 2025 |
-| TCS iON Career Edge - Young Professional | TCS iON | May 2025 |
-| Career Essentials in Software Development | Microsoft & LinkedIn | Dec 2024 |
-| Career Essentials in Generative AI | Microsoft & LinkedIn | Sep 2024 |
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dineshbaburs&bg_color=090d16&color=00f5d4&line=a855f7&point=00f5d4&area=true&area_color=6d28d9&title_color=00f5d4&border_color=1e293b&hide_border=false&custom_title=31-Day%20Contribution%20Wave" alt="GitHub Contribution Wave" width="94%"/>
 </div>
 
----
+<!-- Optional 3D Isometric Contribution Skyline (generated after running .github/workflows/3d-contrib.yml on GitHub):
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Isometric Contribution Graph" width="94%"/>
+</div>
+-->
 
-## 🎓 Education
+<br/>
 
 <div align="center">
-
-| | Institution | Degree / Level | Details |
-|--|-------------|----------------|---------|
-| 🎓 | Christ (Deemed To Be University), Bengaluru | B.Tech — Computer Science & Engineering *(Honors in Cyber Security)* | CGPA **8.0** *(2024–2028)* |
-| 🏫 | Notre Dame of Holy Cross School, Salem | Senior Secondary *(CBSE)* | **2024** |
-
+  <img src="./assets/footer-3d.svg" alt="Dinesh Babu R S — 3D Footer" width="100%"/>
 </div>
-
----
-
-## 📡 Currently Exploring
-
-```text
-AI & ML         →  Intelligent systems · data analysis · career intelligence tools
-Cybersecurity   →  Threat intelligence · network fundamentals · secure system design
-Web & UI/UX     →  Angular · TypeScript · responsive interfaces · user-centered design
-Core Stack      →  Python · Java · C · backend data processing
-```
-
----
-
-<div align="center">
-
-*"Passionate about learning new technologies and applying them to solve real-world problems."*
-
-🇮🇳 India &nbsp;·&nbsp; 🇬🇧 English *(Professional)* &nbsp;·&nbsp; 🗣️ Tamil *(Native)* · Hindi *(Elementary)*
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
