@@ -7,7 +7,7 @@
 </div>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/dineshbaburs/"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn"/></a>&nbsp;&nbsp;<a href="https://github.com/Dineshbaburs"><img src="./assets/btn-github.svg" height="44" alt="GitHub"/></a>&nbsp;&nbsp;<a href="mailto:rsdineshbaburajkumar@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/dineshbaburs/"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn"/></a>&nbsp;&nbsp;<a href="https://github.com/Dineshbaburs"><img src="./assets/btn-github.svg" height="44" alt="GitHub"/></a>&nbsp;&nbsp;<a href="mailto:rsdineshbaburajkumar@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email"/></a>&nbsp;&nbsp;<a href="https://orcid.org/0009-0001-9929-498X"><img src="./assets/btn-orcid.svg" height="44" alt="ORCID"/></a>
 </div>
 
 <br/>
@@ -76,40 +76,17 @@
   <img src="./assets/sec-experience.svg" width="100%" alt="Experience, Leadership & Training"/>
 </div>
 
-<table border="0" width="100%">
-<tr>
-<td width="50%" valign="top">
+<br/>
 
-### 🔹 Software Engineer / FinTech Intern
-**Larsen & Toubro (L&T) EduTech** · *Apr – May 2026 · Chennai*
+<div align="center">
+  <img src="./assets/experience-3d.svg" width="100%" alt="Dinesh Babu R S — 3D Experience & Leadership Cards"/>
+</div>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=white)
-![FinTech](https://img.shields.io/badge/FinTech-0A66C2?style=plastic)
-![Financial Analysis](https://img.shields.io/badge/Financial_Analysis-150458?style=plastic)
+<div align="center">
 
-- Engineered Python backend modules for **Intelligent Expense Categorization Using Transaction Data**.
-- Built transaction processing, financial data pipelines, and ML-assisted automated expense classification.
+<a href="https://github.com/Dineshbaburs/Fintech"><img src="https://img.shields.io/badge/L%26T_FinTech_Repo-0891B2?style=plastic&logo=github&logoColor=white" alt="L&T FinTech Repo"/></a>&nbsp;&nbsp;<a href="https://github.com/Dineshbaburs/OIBSIP"><img src="https://img.shields.io/badge/Oasis_Infobyte_OIBSIP_Repo-6D28D9?style=plastic&logo=github&logoColor=white" alt="OIBSIP Repo"/></a>
 
-</td>
-<td width="50%" valign="top">
-
-### 🔹 Web Development & Designing Intern
-**Oasis Infobyte (AICTE OIB-SIP)** · *Nov – Dec 2025*
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=plastic&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=plastic&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=plastic&logo=javascript&logoColor=black)
-
-- Built 4 responsive interactive web apps spanning productivity, auth flows, glassmorphism UI, and editorial layouts.
-- Strengthened DOM architecture, Flexbox/Grid systems, and clean front-end engineering practices.
-
-</td>
-</tr>
-</table>
-
-- 🧭 **Student Coordinator — Cipher Quest @ MAGNOVITE '26** *(Sep 2026 · Christ University, Kengeri Campus)* — Represented the Dept. of CSE and received a **Certificate of Appreciation** as an Organizing Committee member.
-- 🛡️ **Cyber Security Technical Workshop 2026** *(Jun 2026 · NCSRC @ IIT Madras Research Park, Chennai)* — Intensive hands-on training in Ethical Hacking, Penetration Testing, Digital Forensics, Incident Response, Threat Intelligence, and AI-driven Cyber Defense.
-- 🌐 **TechX Bangalore 2024** *(Nov – Dec 2024 · IEEE Computer Society SYP @ BMSCE & Christ University)* — Active participant across multi-day engineering and networking sessions.
+</div>
 
 <img src="./assets/divider-3d.svg" width="100%" alt=""/>
 
@@ -119,28 +96,34 @@
 
 <div align="center">
 
-| Project | Stack | Key Capabilities |
-|---|---|---|
-| **ResolverLens** *(AIORI 3 Hackathon 2026)* | `Docker` · `DNS` · `Cybersecurity` | Assesses authorised DNS servers for external recursive exposure & amplification risks; classifies into *Recursive*, *Authoritative-only*, *Refused*, or *Inconclusive* with canary checks & rate limiting. |
-| **Decentralized Cloud Integrity Auditing** *(GoI Copyright)* | `Blockchain` · `Cloud Storage` | Copyright-registered decentralized auditing architecture ensuring verifiable data integrity and trust across cloud storage environments. |
-| **Career Navigator – 404: Neural Drift** *(3rd Prize, TechX '26)* | `Python` · `Streamlit` · `PyPDF2` · `Pandas` · `Matplotlib` | Parses resumes via regex & NLP heuristics, scores role readiness, detects skill gaps, builds a 30-day execution roadmap, and simulates Behavioral/Technical/HR interviews. |
-| **Hotel Booking & Room Management System** | `Angular` · `TypeScript` · `Angular Material` · `CSS` | Scalable single-page web application with room search, real-time availability tracking, reservations, and reactive forms. |
-| **Stock Market Dashboard UI/UX** | `HTML` · `CSS` · `JavaScript` · `jQuery` · `Bootstrap` · `Alpha Vantage API` | Live market tracker integrating real-time Alpha Vantage quotes with responsive charts and Chrome DevTools performance tuning. |
-| **Event Calendar UI/UX** | `HTML` · `CSS` · `JavaScript` · `jQuery` · `Bootstrap` | Interactive dynamic scheduling interface with responsive layout and seamless event handling. |
-| **Restaurant UI/UX** | `HTML` · `CSS` | Clean, accessible restaurant showcase focused on modern navigation and cross-device responsiveness. |
+| Project | Stack | Key Capabilities | Repository |
+|---|---|---|---|
+| **Career Navigator – 404: Neural Drift** *(3rd Prize, TechX '26)* | `Python` · `Streamlit` · `PyPDF2` · `Pandas` · `Matplotlib` | Resume parsing, role-readiness scoring, skill-gap detection, 30-day execution roadmap, and Behavioral/Technical/HR mock interview simulator. | <a href="https://github.com/Dineshbaburs/career_navigator"><img src="https://img.shields.io/badge/Code-181717?style=plastic&logo=github&logoColor=white" alt="career_navigator"/></a> |
+| **Intelligent Expense Categorization** *(L&T FinTech)* | `Python` · `Data Analysis` · `ML` | Automated financial transaction processing and ML-assisted expense classification backend built during L&T EduTech internship. | <a href="https://github.com/Dineshbaburs/Fintech"><img src="https://img.shields.io/badge/Code-181717?style=plastic&logo=github&logoColor=white" alt="Fintech"/></a> |
+| **Supply Chain Management & Analytics** | `Python` | Python-driven supply chain operations and analytical processing project. | <a href="https://github.com/Dineshbaburs/supply-chain"><img src="https://img.shields.io/badge/Code-181717?style=plastic&logo=github&logoColor=white" alt="supply-chain"/></a> |
+| **Countdown Timer & Notification Backend** | `JavaScript` · `Node.js` · `Express.js` · `MongoDB` | RESTful backend notification and countdown timer service powered by Express and MongoDB. | <a href="https://github.com/Dineshbaburs/Countdown-Timer-Notification-App-Backend-Development-with-Node.js-Express-and-Mongo"><img src="https://img.shields.io/badge/Code-181717?style=plastic&logo=github&logoColor=white" alt="Countdown Backend"/></a> |
+| **Hotel Booking & Room Management System** | `TypeScript` · `Angular` · `Angular Material` | Enterprise-grade SPA for room search, availability tracking, reactive booking forms, and dedicated database service. | <a href="https://github.com/Dineshbaburs/hotel-booking-system-enterprise"><img src="https://img.shields.io/badge/Enterprise-181717?style=plastic&logo=github&logoColor=white" alt="Enterprise Repo"/></a> <a href="https://github.com/Dineshbaburs/hotel-booking-system"><img src="https://img.shields.io/badge/Core-3178C6?style=plastic&logo=github&logoColor=white" alt="Core Repo"/></a> <a href="https://github.com/Dineshbaburs/hotel-db"><img src="https://img.shields.io/badge/DB-0F9D58?style=plastic&logo=github&logoColor=white" alt="Hotel DB"/></a> |
+| **Football Manager Pro** | `TypeScript` · `Angular` | Interactive football team and match management application built with TypeScript. | <a href="https://github.com/Dineshbaburs/football-manager-pro"><img src="https://img.shields.io/badge/Code-181717?style=plastic&logo=github&logoColor=white" alt="football-manager-pro"/></a> |
+| **Event Management System Pro** | `TypeScript` · `Angular` | Full-featured event scheduling, coordination, and management web application. | <a href="https://github.com/Dineshbaburs/event-management-system-pro"><img src="https://img.shields.io/badge/Code-181717?style=plastic&logo=github&logoColor=white" alt="event-management-system-pro"/></a> |
+| **Stock Market Dashboard UI/UX** | `HTML` · `CSS` · `JavaScript` · `jQuery` · `Bootstrap` · `Alpha Vantage API` | Live market dashboard integrating Alpha Vantage stock feeds with responsive visualizations and Chrome DevTools optimization. | <a href="https://github.com/Dineshbaburs/UI-UX_Stock_Market_Dashboard_Final_Project"><img src="https://img.shields.io/badge/Code-181717?style=plastic&logo=github&logoColor=white" alt="Stock Market Dashboard"/></a> |
+| **Event Calendar UI/UX** | `HTML` · `CSS` · `JavaScript` · `jQuery` · `Bootstrap` | Interactive dynamic scheduling calendar with responsive Bootstrap styling. | <a href="https://github.com/Dineshbaburs/UI-UX_Event_Calendar_Final_Project"><img src="https://img.shields.io/badge/Code-181717?style=plastic&logo=github&logoColor=white" alt="Event Calendar"/></a> |
+| **Flight Booking UI/UX** | `HTML` · `CSS` | Clean, responsive flight search and reservation user interface. | <a href="https://github.com/Dineshbaburs/UI-UX_FlightBooking_Project"><img src="https://img.shields.io/badge/Code-181717?style=plastic&logo=github&logoColor=white" alt="Flight Booking UI/UX"/></a> |
+| **Restaurant UI/UX** | `HTML` · `CSS` | Accessible, responsive culinary menu showcase and navigation UI. | <a href="https://github.com/Dineshbaburs/UI-UX_Restaurant_Project"><img src="https://img.shields.io/badge/Code-181717?style=plastic&logo=github&logoColor=white" alt="Restaurant UI/UX"/></a> |
+| **ResolverLens** *(AIORI 3 Hackathon 2026)* | `Docker` · `DNS` · `Cybersecurity` | Assesses authorised DNS servers for external recursive exposure & amplification risks via canary verification and rate limiting. | *Hackathon Build* |
+| **Decentralized Cloud Integrity Auditing** *(GoI Copyright)* | `Blockchain` · `Cloud Storage` | Copyright-registered decentralized auditing architecture ensuring verifiable cloud storage data integrity. | *GoI Copyright* |
 
 </div>
 
 <details>
-<summary><b>🧩 Click to expand Oasis Infobyte (OIB-SIP) Web & UI/UX Builds (4 Projects)</b></summary>
+<summary><b>🧩 Click to expand Oasis Infobyte (OIB-SIP) Web & UI/UX Builds — <a href="https://github.com/Dineshbaburs/OIBSIP">Dineshbaburs/OIBSIP</a> (4 Projects)</b></summary>
 <br/>
 
-| Project | Stack | Highlights |
-|---|---|---|
-| **Daily Task Manager Web App** | `HTML5` · `CSS3` · `JavaScript` | Glassmorphism productivity dashboard with task CRUD, `All / Pending / Completed` filtering, and live task statistics. |
-| **Simple Authentication System** | `HTML5` · `CSS3` · `JavaScript` | Single-page login, registration, and confirmation screens driven by dynamic JS state switching and input validation. |
-| **Modern Neon Calculator** | `HTML5` · `CSS3` · `JavaScript` | Futuristic neon-glow glass interface supporting full arithmetic operations with both mouse and keyboard bindings. |
-| **Ratan Tata Tribute Webpage** | `HTML5` · `CSS3` | Responsive card-based editorial layout featuring a hero overlay banner, gallery, and smooth hover transitions. |
+| Project | Stack | Highlights | Repository |
+|---|---|---|---|
+| **Daily Task Manager Web App** | `HTML5` · `CSS3` · `JavaScript` | Glassmorphism productivity dashboard with task CRUD, `All / Pending / Completed` filtering, and live task statistics. | <a href="https://github.com/Dineshbaburs/OIBSIP"><img src="https://img.shields.io/badge/OIBSIP-181717?style=plastic&logo=github&logoColor=white" alt="OIBSIP"/></a> |
+| **Simple Authentication System** | `HTML5` · `CSS3` · `JavaScript` | Single-page login, registration, and confirmation screens driven by dynamic JS state switching and input validation. | <a href="https://github.com/Dineshbaburs/OIBSIP"><img src="https://img.shields.io/badge/OIBSIP-181717?style=plastic&logo=github&logoColor=white" alt="OIBSIP"/></a> |
+| **Modern Neon Calculator** | `HTML5` · `CSS3` · `JavaScript` | Futuristic neon-glow glass interface supporting full arithmetic operations with both mouse and keyboard bindings. | <a href="https://github.com/Dineshbaburs/OIBSIP"><img src="https://img.shields.io/badge/OIBSIP-181717?style=plastic&logo=github&logoColor=white" alt="OIBSIP"/></a> |
+| **Ratan Tata Tribute Webpage** | `HTML5` · `CSS3` | Responsive card-based editorial layout featuring a hero overlay banner, gallery, and smooth hover transitions. | <a href="https://github.com/Dineshbaburs/OIBSIP"><img src="https://img.shields.io/badge/OIBSIP-181717?style=plastic&logo=github&logoColor=white" alt="OIBSIP"/></a> |
 
 </details>
 
@@ -152,21 +135,24 @@
 
 <div align="center">
 
-| Certification | Issuer | Issued | Focus |
-|---|---|---|---|
-| **Advanced JavaScript Backend Frameworks (Node JS, Express JS)** | L&T EduTech | Aug 2026 | `Node.js` · `Express.js` · `REST APIs` *(First Class)* |
-| **AWS Academy Graduate – Cloud Foundations** | AWS Academy | 2026 | `AWS` · `Cloud Architecture` *(20h)* |
-| **Software Engineering** | Infosys Springboard | Sep 2026 | `SDLC` · `Engineering Practices` |
-| **Network Fundamentals** | Infosys Springboard | Jan 2026 | `OSI/TCP-IP` · `Networking` |
-| **Advanced JavaScript Frontend Frameworks (Angular / React)** | L&T EduTech | Nov 2025 | `Angular` · `React` *(First Class Distinction)* |
-| **MongoDB & Document Model / Atlas / Basics for Students** | MongoDB | Jun–Nov 2025 | `MongoDB` · `Atlas` · `NoSQL` |
-| **Front End UI and UX Developer** | L&T EduTech | Jun–Oct 2025 | `UI/UX` · `Responsive Web` |
-| **Python Programming: A Practical Approach** | Udemy | Sep 2025 | `Python` |
-| **Foundation Level Threat Intelligence Analyst** | arcX | Aug 2025 | `Cyber Threat Intelligence` |
-| **Data Science and Analytics** | HP LIFE | May 2025 | `Data Science` · `Analytics` |
-| **TCS iON Career Edge – Young Professional** | TCS iON | May 2025 | `ITSM` · `Communication` · `Career Skills` |
-| **MATLAB Onramp** | MathWorks | 2025 | `MATLAB` · `Data Visualization` |
-| **Career Essentials in Software Development & Generative AI** | Microsoft & LinkedIn | Aug–Dec 2024 | `Programming` · `Generative AI` · `AI Ethics` |
+| Certification | Issuer | Issued | Focus | Verify |
+|---|---|---|---|---|
+| **Advanced JavaScript Backend Frameworks (Node JS, Express JS)** | L&T EduTech | Aug 2026 | `Node.js` · `Express.js` *(First Class)* | — |
+| **AWS Academy Graduate – Cloud Foundations** | AWS Academy | 2026 | `AWS` · `Cloud Architecture` *(20h)* | — |
+| **Software Engineering** | Infosys Springboard | Sep 2026 | `SDLC` · `Engineering Practices` | — |
+| **Network Fundamentals** | Infosys Springboard | Jan 2026 | `OSI/TCP-IP` · `Networking` | — |
+| **Advanced JavaScript Frontend Frameworks (Angular / React)** | L&T EduTech | Nov 2025 | `Angular` · `React` *(First Class)* | <a href="https://iggnitewebcertification.lntedutech.com/?certificationID=1jh5d5_NKOWo1Lb_337238360435915&name=DINESH%20BABU%20R%20S&course=Advanced%20JavaScript%20Frontend%20Frameworks%20(Angular%20%2F%20React)"><img src="https://img.shields.io/badge/Verify-0891B2?style=plastic" alt="Verify L&T Frontend"/></a> |
+| **MongoDB and the Document Model** | MongoDB | Nov 2025 | `MongoDB` · `Document Model` | <a href="https://learn.mongodb.com/c/FKAlxtyNT-SkXAb0ECbZEw"><img src="https://img.shields.io/badge/Verify-47A248?style=plastic&logo=mongodb&logoColor=white" alt="Verify MongoDB Document"/></a> |
+| **Getting Started with MongoDB Atlas** | MongoDB | Nov 2025 | `MongoDB Atlas` · `NoSQL` | <a href="https://learn.mongodb.com/c/SMUKYOihRhC-gYdNbqdj7A"><img src="https://img.shields.io/badge/Verify-47A248?style=plastic&logo=mongodb&logoColor=white" alt="Verify MongoDB Atlas"/></a> |
+| **Front End UI and UX Developer** | L&T EduTech | Jun–Oct 2025 | `UI/UX` · `Responsive Web` | <a href="https://externalresourcelms.blob.core.windows.net/sharecontent/553029989839784/index.html"><img src="https://img.shields.io/badge/Verify-0891B2?style=plastic" alt="Verify L&T UI/UX"/></a> |
+| **Python Programming: A Practical Approach** | Udemy | Sep 2025 | `Python` | <a href="https://www.udemy.com/certificate/UC-2ccb0161-f6d9-4a1b-b11d-cfd9c41bc8d9/"><img src="https://img.shields.io/badge/Verify-A435F0?style=plastic&logo=udemy&logoColor=white" alt="Verify Udemy"/></a> |
+| **Foundation Level Threat Intelligence Analyst** | arcX | Aug 2025 | `Cyber Threat Intelligence` | <a href="https://arcx.io/verify-certificate?id=d14f9f4447c4fdc26ee95ed521692717ff7ce1c5&k=f9ad7785496542f5b12055e42e74fa5f"><img src="https://img.shields.io/badge/Verify-6D28D9?style=plastic" alt="Verify arcX"/></a> |
+| **MongoDB Basics for Students** | MongoDB / Credly | Jun 2025 | `Distributed DB` · `Atlas` | <a href="https://www.credly.com/badges/cc68ceef-ce41-46ff-84a6-757e31b2b21f/linked_in_profile"><img src="https://img.shields.io/badge/Verify-FF6B00?style=plastic&logo=credly&logoColor=white" alt="Verify Credly"/></a> |
+| **Data Science and Analytics** | HP LIFE | May 2025 | `Data Science` · `Analytics` | <a href="https://www.life-global.org/certificate/385827b0-41af-4ab6-9afb-f9ee0bc9fc25"><img src="https://img.shields.io/badge/Verify-0096D6?style=plastic" alt="Verify HP LIFE"/></a> |
+| **TCS iON Career Edge – Young Professional** | TCS iON | May 2025 | `ITSM` · `Communication` | — |
+| **MATLAB Onramp** | MathWorks | 2025 | `MATLAB` · `Data Visualization` | — |
+| **Career Essentials in Software Development** | Microsoft & LinkedIn | Dec 2024 | `Programming` · `Software Dev` | <a href="https://www.linkedin.com/learning/certificates/6ee098d41fe20d103eff54cf3224b4ca1409ab9ba7e88f9e4df6550c55151560/"><img src="https://img.shields.io/badge/Verify-0A66C2?style=plastic" alt="Verify MS Software Dev"/></a> |
+| **Career Essentials in Generative AI** | Microsoft & LinkedIn | Aug 2024 | `Generative AI` · `AI Ethics` | <a href="https://www.linkedin.com/learning/certificates/daced32cecb601c6d2c01615ddaa7688e2c48b5543084407be3c801efe995bb5/"><img src="https://img.shields.io/badge/Verify-0A66C2?style=plastic" alt="Verify MS GenAI"/></a> |
 
 </div>
 
@@ -233,6 +219,18 @@
 <!-- 3D-SKYLINE:START -->
 <!-- Auto-populated by .github/workflows/update-telemetry.yml after your first push -->
 <!-- 3D-SKYLINE:END -->
+
+<br/>
+
+<!-- SNAKE-CONTRIB:START -->
+<!-- Auto-populated by .github/workflows/update-telemetry.yml after your first push -->
+<!-- SNAKE-CONTRIB:END -->
+
+<br/>
+
+<div align="center">
+  <img src="./assets/opento-3d.svg" alt="Open To Internships, Research and Collaborations" width="100%"/>
+</div>
 
 <br/>
 

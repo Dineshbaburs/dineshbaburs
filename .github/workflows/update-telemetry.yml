@@ -53,6 +53,16 @@ jobs:
           output_path: assets/generated/activity-graph.svg
           token: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
 
+      - name: Generate Animated GitHub Contribution Snake
+        continue-on-error: true
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/generated/github-snake-cyber.svg?palette=github-dark&color_snake=#00f5d4&color_dots=#161b22,#3b0764,#6d28d9,#a855f7,#00f5d4
+        env:
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+
       - name: Switch README telemetry markers to generated local SVGs when available
         run: |
           python3 - <<'EOF'
@@ -98,6 +108,15 @@ jobs:
                   '</div>'
               )
               content = replace_block(content, "3D-SKYLINE", skyline_block)
+
+          snake_svg = "assets/generated/github-snake-cyber.svg"
+          if os.path.exists(snake_svg) and os.path.getsize(snake_svg) > 100:
+              snake_block = (
+                  '<div align="center">\n'
+                  f'  <img src="./{snake_svg}" alt="Animated Contribution Snake" width="96%"/>\n'
+                  '</div>'
+              )
+              content = replace_block(content, "SNAKE-CONTRIB", snake_block)
 
           with open("README.md", "w", encoding="utf-8") as f:
               f.write(content)
