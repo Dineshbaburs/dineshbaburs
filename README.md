@@ -3,22 +3,11 @@
 </div>
 
 <div align="center">
-  <a href="https://github.com/Dineshbaburs">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1100&color=00F5D4&center=true&vCenter=true&width=760&height=42&lines=B.Tech+CSE+(Hons.+in+Cyber+Security)+%40+Christ+University;FinTech+%26+Software+Intern+%40+L%26T+EduTech;GoI+Registered+Copyright+Author+%E2%80%A2+Blockchain+%26+Cloud;AIORI+3+%26+TechX+Builder+%E2%80%A2+ResolverLens+%26+Career+Navigator;Angular+%E2%80%A2+Node.js+%E2%80%A2+Python+%E2%80%A2+Docker+%E2%80%A2+MongoDB" alt="Typing SVG" />
-  </a>
+  <a href="https://github.com/Dineshbaburs"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1100&color=00F5D4&center=true&vCenter=true&width=760&height=42&lines=B.Tech+CSE+(Hons.+in+Cyber+Security)+%40+Christ+University;FinTech+%26+Software+Intern+%40+L%26T+EduTech;GoI+Registered+Copyright+Author+%E2%80%A2+Blockchain+%26+Cloud;AIORI+3+%26+TechX+Builder+%E2%80%A2+ResolverLens+%26+Career+Navigator;Angular+%E2%80%A2+Node.js+%E2%80%A2+Python+%E2%80%A2+Docker+%E2%80%A2+MongoDB" alt="Typing SVG"/></a>
 </div>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/dineshbaburs/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/Dineshbaburs">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="mailto:rsdineshbaburajkumar@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Dineshbaburs&color=0891b2&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
+  <a href="https://www.linkedin.com/in/dineshbaburs/"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn"/></a>&nbsp;&nbsp;<a href="https://github.com/Dineshbaburs"><img src="./assets/btn-github.svg" height="44" alt="GitHub"/></a>&nbsp;&nbsp;<a href="mailto:rsdineshbaburajkumar@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email"/></a>
 </div>
 
 <br/>
@@ -76,13 +65,9 @@ I build across **Cybersecurity**, **Full-Stack Web Engineering**, **UI/UX Design
 
 <div align="center">
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=py,java,c,ts,js,nodejs,express,mongodb,docker,aws&perline=10" alt="Core Backend, Cloud and Systems Stack"/>
-</a>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,java,c,ts,js,nodejs,express,mongodb,docker,aws&perline=10" alt="Core Backend, Cloud and Systems Stack"/></a>
 <br/>
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=html,css,angular,react,bootstrap,jquery,matlab,git,github,vscode&perline=10" alt="Frontend, Data and Tooling Stack"/>
-</a>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=html,css,angular,react,bootstrap,jquery,matlab,git,github,vscode&perline=10" alt="Frontend, Data and Tooling Stack"/></a>
 
 <br/><br/>
 
@@ -112,13 +97,7 @@ I build across **Cybersecurity**, **Full-Stack Web Engineering**, **UI/UX Design
 <div align="center">
 
 ✍️ **Published Technical Writing:** &nbsp;
-<a href="https://theancienttimesnews.com/the-gene-editing-revolution-crispr-technology/">
-  <img src="https://img.shields.io/badge/The_Ancient_Times-CRISPR_Technology-0891B2?style=plastic" alt="CRISPR Article"/>
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/pulse/my-oibsip-internship-journey-oasis-infobyte-dinesh-babu-r-s-w7hhc/">
-  <img src="https://img.shields.io/badge/LinkedIn_Pulse-OIBSIP_Internship_Journey-0A66C2?style=plastic&logo=linkedin&logoColor=white" alt="OIBSIP Article"/>
-</a>
+<a href="https://theancienttimesnews.com/the-gene-editing-revolution-crispr-technology/"><img src="https://img.shields.io/badge/The_Ancient_Times-CRISPR_Technology-0891B2?style=plastic" alt="CRISPR Article"/></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/pulse/my-oibsip-internship-journey-oasis-infobyte-dinesh-babu-r-s-w7hhc/"><img src="https://img.shields.io/badge/LinkedIn_Pulse-OIBSIP_Internship_Journey-0A66C2?style=plastic&logo=linkedin&logoColor=white" alt="OIBSIP Article"/></a>
 
 </div>
 
@@ -254,9 +233,7 @@ I build across **Cybersecurity**, **Full-Stack Web Engineering**, **UI/UX Design
 <br/>
 
 <div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://trophy.ryglcloud.net/?username=Dineshbaburs&theme=tokyonight&no-frame=true&no-bg=true&column=6&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C&margin-w=12" alt="GitHub Profile Trophies"/>
-  </a>
+  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://trophy.ryglcloud.net/?username=Dineshbaburs&theme=tokyonight&no-frame=true&no-bg=true&column=6&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C&margin-w=12" alt="GitHub Profile Trophies"/></a>
 </div>
 
 <br/>
