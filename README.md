@@ -195,8 +195,13 @@
 
 <!-- STATS-CARDS:START -->
 <div align="center">
-  <img height="175" src="https://github-stats-extended.vercel.app/api?username=Dineshbaburs&show_icons=true&theme=tokyonight&hide_border=false&border_color=1e293b&include_all_commits=true&count_private=true&bg_color=090d16&title_color=00f5d4&icon_color=a855f7&text_color=e2e8f0&border_radius=12" alt="Dinesh's GitHub Stats"/>
-  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Dineshbaburs&layout=compact&theme=tokyonight&hide_border=false&border_color=1e293b&bg_color=090d16&title_color=00f5d4&text_color=e2e8f0&langs_count=8&border_radius=12" alt="Top Languages"/>
+  <img width="48%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile Details"/>
+  <img width="48%" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats"/>
+</div>
+<br/>
+<div align="center">
+  <img width="48%" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top Languages"/>
+  <img width="48%" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive Time"/>
 </div>
 <!-- STATS-CARDS:END -->
 
@@ -210,14 +215,16 @@
 
 <!-- ACTIVITY-WAVE:START -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Dineshbaburs&bg_color=090d16&color=00f5d4&line=a855f7&point=00f5d4&area=true&area_color=6d28d9&title_color=00f5d4&border_color=1e293b&hide_border=false&custom_title=31-Day%20Contribution%20Wave" alt="GitHub Contribution Wave" width="96%"/>
+  <img src="./assets/generated/activity-graph.svg" alt="GitHub Contribution Wave" width="96%"/>
 </div>
 <!-- ACTIVITY-WAVE:END -->
 
 <br/>
 
 <!-- 3D-SKYLINE:START -->
-<!-- Auto-populated by .github/workflows/update-telemetry.yml after your first push -->
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Isometric Contribution Skyline" width="96%"/>
+</div>
 <!-- 3D-SKYLINE:END -->
 
 <br/>
