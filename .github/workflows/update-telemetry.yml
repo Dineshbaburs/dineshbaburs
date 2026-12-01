@@ -1,0 +1,111 @@
+name: Auto-Update 3D Telemetry & Stats
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - ".github/workflows/update-telemetry.yml"
+  schedule:
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telemetry-update-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update-telemetry:
+    runs-on: ubuntu-latest
+    name: Build 3D Contrib, Stats & Activity Graph
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate GitHub Profile Summary Cards (Stats & Top Languages)
+        continue-on-error: true
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          THEME: tokyonight
+
+      - name: Sync repository after summary cards commit
+        run: git pull --rebase origin main || true
+
+      - name: Generate 3D Isometric Contribution Skyline
+        continue-on-error: true
+        uses: yoshi389111/github-profile-3d-contrib@0.8.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Generate 31-Day Contribution Activity Wave
+        continue-on-error: true
+        uses: maurodesouza/github-readme-activity-graph-action@v1
+        with:
+          username: ${{ github.repository_owner }}
+          options: bg_color=090d16&color=00f5d4&line=a855f7&point=00f5d4&area=true&area_color=6d28d9&title_color=00f5d4&border_color=1e293b&hide_border=false&custom_title=31-Day%20Contribution%20Wave
+          output_path: assets/generated/activity-graph.svg
+          token: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Switch README telemetry markers to generated local SVGs when available
+        run: |
+          python3 - <<'EOF'
+          import os, re
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              content = f.read()
+
+          def replace_block(text, name, inner):
+              pattern = rf"(<!-- {name}:START -->).*?(<!-- {name}:END -->)"
+              return re.sub(pattern, lambda m: f"{m.group(1)}\n{inner}\n{m.group(2)}", text, flags=re.DOTALL)
+
+          stats_svg = "profile-summary-card-output/tokyonight/3-stats.svg"
+          langs_svg = "profile-summary-card-output/tokyonight/1-repos-per-language.svg"
+          details_svg = "profile-summary-card-output/tokyonight/0-profile-details.svg"
+          time_svg = "profile-summary-card-output/tokyonight/4-productive-time.svg"
+          if all(os.path.exists(p) and os.path.getsize(p) > 100 for p in (stats_svg, langs_svg, details_svg, time_svg)):
+              stats_block = (
+                  '<div align="center">\n'
+                  f'  <img width="48%" src="./{details_svg}" alt="Profile Details"/>\n'
+                  f'  <img width="48%" src="./{stats_svg}" alt="GitHub Stats"/>\n'
+                  '</div>\n<br/>\n<div align="center">\n'
+                  f'  <img width="48%" src="./{langs_svg}" alt="Top Languages"/>\n'
+                  f'  <img width="48%" src="./{time_svg}" alt="Productive Time"/>\n'
+                  '</div>'
+              )
+              content = replace_block(content, "STATS-CARDS", stats_block)
+
+          wave_svg = "assets/generated/activity-graph.svg"
+          if os.path.exists(wave_svg) and os.path.getsize(wave_svg) > 100:
+              wave_block = (
+                  '<div align="center">\n'
+                  f'  <img src="./{wave_svg}" alt="GitHub Contribution Wave" width="96%"/>\n'
+                  '</div>'
+              )
+              content = replace_block(content, "ACTIVITY-WAVE", wave_block)
+
+          skyline_svg = "profile-3d-contrib/profile-night-rainbow.svg"
+          if os.path.exists(skyline_svg) and os.path.getsize(skyline_svg) > 100:
+              skyline_block = (
+                  '<div align="center">\n'
+                  f'  <img src="./{skyline_svg}" alt="3D Isometric Contribution Skyline" width="96%"/>\n'
+                  '</div>'
+              )
+              content = replace_block(content, "3D-SKYLINE", skyline_block)
+
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(content)
+          EOF
+
+      - name: Commit and push updated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md profile-3d-contrib/ profile-summary-card-output/ assets/generated/ 2>/dev/null || git add -A .
+          git diff --staged --quiet || (git commit -m "chore: auto-update 3D telemetry SVGs [skip ci]" && git push)
